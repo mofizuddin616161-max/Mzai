@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">NOVA AI</string>
+    <string name="tagline_neural_core">Personal Neural Assistant</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_lens">Lens</string>
+    <string name="nav_automation">Automation</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_get_started">Initialize NOVA AI</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_refresh_status">Refresh Status</string>
+    <string name="cd_nova_hero">NOVA AI neural core visual artwork</string>
+    <string name="cd_nova_emblem">NOVA AI emblem</string>
+    <string name="cd_back_button">Navigate back</string>
+</resources>

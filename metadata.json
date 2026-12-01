@@ -1,0 +1,6 @@
+{
+  "name": "NOVA AI",
+  "description": "Complete Android AI Assistant with Voice, Chat, Automation, Neural Lens, and Privacy Dashboard",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
